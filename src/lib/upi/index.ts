@@ -1,6 +1,6 @@
 import catalogJson from "./catalog.json";
-import { getLiveCatalog } from "./live";
-import type { Catalog, Status, UpiBridge, UpiNode } from "./types";
+import { getLiveCatalog } from "./live.ts";
+import type { Catalog, Status, UpiBridge, UpiNode } from "./types.ts";
 
 export type { Catalog, Status, UpiBridge, UpiNode, UpiSource, Quantity, Evidence } from "./types";
 export type { Relation } from "./graph";

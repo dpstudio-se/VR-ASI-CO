@@ -1,4 +1,4 @@
-import type { Status } from "./types";
+import type { Status } from "./types.ts";
 
 /** Public X identity. Follower/following lists are not in the search surface; replies are. */
 export const X_ACCOUNT = {

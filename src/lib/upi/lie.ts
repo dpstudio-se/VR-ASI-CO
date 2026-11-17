@@ -1,4 +1,4 @@
-import { nearlyEqual, type RoundTrip } from "./group";
+import { nearlyEqual, type RoundTrip } from "./group.ts";
 
 /** Software tests of Lie algebras. Infinitesimal groups, not a new force. */
 

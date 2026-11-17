@@ -1,4 +1,4 @@
-import type { Catalog, Status, UpiBridge, UpiNode, UpiSource } from "./types";
+import type { Catalog, Status, UpiBridge, UpiNode, UpiSource } from "./types.ts";
 
 export const DNA = {
   owner: "dpstudio-se",

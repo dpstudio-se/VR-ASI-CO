@@ -1,7 +1,7 @@
 import { create } from "zustand";
 import catalogJson from "./catalog.json";
-import type { Catalog } from "./types";
-import { DNA } from "./hydrate";
+import type { Catalog } from "./types.ts";
+import { DNA } from "./hydrate.ts";
 
 export const SNAPSHOT = catalogJson as Catalog;
 

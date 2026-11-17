@@ -1,5 +1,5 @@
-import type { UpiBridge } from "./types";
-import { GRAPH_HEIGHT, GRAPH_WIDTH, nodeRadius, type GraphPoint } from "./graph";
+import type { UpiBridge } from "./types.ts";
+import { GRAPH_HEIGHT, GRAPH_WIDTH, nodeRadius, type GraphPoint } from "./graph.ts";
 
 export type ForceAlgo = "editorial" | "fruchterman" | "atlas" | "spring";
 

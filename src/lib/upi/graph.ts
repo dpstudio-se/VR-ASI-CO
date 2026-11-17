@@ -1,5 +1,5 @@
-import type { Status, UpiBridge, UpiNode } from "./types";
-import { getLiveCatalog } from "./live";
+import type { Status, UpiBridge, UpiNode } from "./types.ts";
+import { getLiveCatalog } from "./live.ts";
 
 export type Relation = "DERIVED_FROM" | "MEASURED_BY" | "DUAL_TO" | "STOPS_AT";
 

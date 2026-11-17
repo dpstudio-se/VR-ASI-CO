@@ -1,4 +1,4 @@
-import type { Status } from "./types";
+import type { Status } from "./types.ts";
 
 /** Decimal bytes, matching the dissertation’s TB/GB figures. */
 const TB = 1e12;

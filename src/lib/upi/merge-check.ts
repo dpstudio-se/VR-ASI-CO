@@ -1,4 +1,4 @@
-import { isStatus, parseAddress } from "./hydrate";
+import { isStatus, parseAddress } from "./hydrate.ts";
 
 const NODE_KEYS = new Set([
   "address",

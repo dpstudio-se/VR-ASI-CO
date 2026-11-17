@@ -1,9 +1,9 @@
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
-import { DNA, hydrateCatalog, schemaBridge, schemaNode } from "./hydrate";
-import { mergeCheck } from "./merge-check";
-import type { PrDetail, PrFile, PrListItem } from "./pr-types";
-import type { Catalog, Status } from "./types";
+import { DNA, hydrateCatalog, schemaBridge, schemaNode } from "./hydrate.ts";
+import { mergeCheck } from "./merge-check.ts";
+import type { PrDetail, PrFile, PrListItem } from "./pr-types.ts";
+import type { Catalog, Status } from "./types.ts";
 
 export type { PrCheck, PrDetail, PrFile, PrListItem, PrReview } from "./pr-types";
 

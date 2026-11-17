@@ -1,4 +1,4 @@
-import type { MergeCheck } from "./merge-check";
+import type { MergeCheck } from "./merge-check.ts";
 
 export type PrListItem = {
   number: number;

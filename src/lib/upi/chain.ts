@@ -1,4 +1,4 @@
-import type { Status } from "./types";
+import type { Status } from "./types.ts";
 import {
   PLANCK_LENGTH,
   bekensteinHawkingSOverK,
@@ -6,8 +6,8 @@ import {
   formatScientific,
   massEquivalent,
   schwarzschildRadius,
-} from "./physics";
-import { planckEinsteinRoundTrip } from "./group";
+} from "./physics.ts";
+import { planckEinsteinRoundTrip } from "./group.ts";
 
 export type ChainBead = {
   id: string;

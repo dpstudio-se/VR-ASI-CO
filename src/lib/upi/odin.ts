@@ -1,15 +1,15 @@
-import type { Status } from "./types";
+import type { Status } from "./types.ts";
 import { evaluateOmega1766 } from "./omega1766.ts";
-import { decodeGolay, encodeGolay } from "./golay";
-import { ELECTRON_KG, einsteinRoundTrip } from "./einstein";
+import { decodeGolay, encodeGolay } from "./golay.ts";
+import { ELECTRON_KG, einsteinRoundTrip } from "./einstein.ts";
 import {
   lorentzRoundTrip,
   planckEinsteinRoundTrip,
   u1RoundTrip,
   znRoundTrip,
-} from "./group";
-import { jacobiResidual, so11RoundTrip, so3RoundTrip } from "./lie";
-import { G_NEWTON, PLANCK_H, PLANCK_LENGTH, SPEED_OF_LIGHT, BOLTZMANN_K } from "./physics";
+} from "./group.ts";
+import { jacobiResidual, so11RoundTrip, so3RoundTrip } from "./lie.ts";
+import { G_NEWTON, PLANCK_H, PLANCK_LENGTH, SPEED_OF_LIGHT, BOLTZMANN_K } from "./physics.ts";
 
 export type OdinLayer = "micro" | "meso" | "macro";
 export type OdinKeep = "keep" | "drop";

@@ -1,5 +1,5 @@
-import type { Status } from "./types";
-import { CORPUS } from "./indaleko";
+import type { Status } from "./types.ts";
+import { CORPUS } from "./indaleko.ts";
 
 export type DedupKeep = "keep" | "drop";
 export type DedupMode = "whole" | "fixed" | "cdc";

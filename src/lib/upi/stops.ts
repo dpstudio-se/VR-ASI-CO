@@ -1,7 +1,7 @@
-import type { Catalog, Status, UpiBridge, UpiNode } from "./types";
-import { DNA } from "./hydrate";
-import { HELD_ROWS, OPEN_STOPS } from "./indaleko";
-import { X_OPEN_STOPS } from "./x-graph";
+import type { Catalog, Status, UpiBridge, UpiNode } from "./types.ts";
+import { DNA } from "./hydrate.ts";
+import { HELD_ROWS, OPEN_STOPS } from "./indaleko.ts";
+import { X_OPEN_STOPS } from "./x-graph.ts";
 
 export type StopGroup = "open" | "indaleko" | "ledger" | "held" | "x";
 export type StopKind = "desk" | "node" | "bridge";

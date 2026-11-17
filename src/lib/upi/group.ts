@@ -1,4 +1,4 @@
-import { PLANCK_H, SPEED_OF_LIGHT } from "./physics";
+import { PLANCK_H, SPEED_OF_LIGHT } from "./physics.ts";
 
 /** Software tests of group axioms. Not a claim that nature is a finite group. */
 
