@@ -1,10 +1,6 @@
 # Skill: Fc+ Operational
 
-Optional for agents. Activate during exploration or long sessions.
+Optional. Logs results back to UPI for empirical collection.
 
-### Modes
-- Full
-- Structured
-- Live (with buffer)
-
-Tracks efficiency over time.
+### Qualification
+Uses 3→6→9→12 for both Fc+ and fc-.
