@@ -60,11 +60,11 @@ function assertClaimsShape(value: unknown): asserts value is HostAttestationClai
   }
 }
 
-function validEndpoint(value: string): boolean {
+function validEndpoint(value: string, allowedHosts: readonly string[]): boolean {
   try {
     const url = new URL(value);
     const host = url.hostname.toLowerCase();
-    return url.protocol === "https:" &&
+    return allowedHosts.includes(host) && url.protocol === "https:" &&
       !url.username && !url.password &&
       !url.search && !url.hash &&
       host !== "localhost" && host !== "127.0.0.1" &&
@@ -116,7 +116,7 @@ export function verifyHostAttestation(
     typeof claims.provider !== "string" || !claims.provider.trim() ||
     typeof claims.model !== "string" || !claims.model.trim() ||
     typeof claims.inferenceRequestId !== "string" || !claims.inferenceRequestId.trim() ||
-    typeof claims.endpoint !== "string" || !validEndpoint(claims.endpoint)
+    typeof claims.endpoint !== "string" || !validEndpoint(claims.endpoint, trusted.allowedEndpointHosts)
   ) {
     throw new Error("HOST_ATTESTATION_BINDING_INVALID");
   }
