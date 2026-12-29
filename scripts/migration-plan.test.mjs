@@ -61,6 +61,7 @@ test("the auth schema stays outside the application migration directory", () => 
   const rootSqlFiles = readdirSync(migrationsDir).filter((name) => name.endsWith(".sql"));
   assert.ok(!rootSqlFiles.includes("0001_auth.sql"));
   assert.ok(readdirSync(join(migrationsDir, "auth")).includes("0001_auth.sql"));
+  // Application-owned migrations are allowed in the root migration directory.
   assert.ok(rootSqlFiles.every((name) => /^000[2-9]_/.test(name)));
 });
 
